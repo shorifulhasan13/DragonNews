@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme "mytheme" {
+    --font-family: 'Poppins', sans-serif;
+}
